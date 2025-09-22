@@ -1,0 +1,56 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <title>Ai's POS</title>
+  <script src="script.js" defer></script>
+  <script src="https://cdn.tailwindcss.com"></script>
+</head>
+<body class="bg-gray-100 flex items-center justify-center mt-10">
+
+  <div class="bg-white shadow-lg rounded-xl p-6 w-100">
+    <h1 class="text-2xl font-bold mb-4 text-center text-pink-600">Ai's POS</h1>
+
+    <div class="space-y-3">
+
+      <div class="flex space-x-2">
+        <input type="text" placeholder="Item Name" class="flex-1 p-2 border rounded">
+        <input type="number" id="item1" placeholder="Price" class="w-24 p-2 border rounded">
+      </div>
+
+      <div class="flex space-x-2">
+        <input type="text" placeholder="Item Name" class="flex-1 p-2 border rounded">
+        <input type="number" id="item2" placeholder="Price" class="w-24 p-2 border rounded">
+      </div>
+
+      <div class="flex space-x-2">
+        <input type="text" placeholder="Item Name" class="flex-1 p-2 border rounded">
+        <input type="number" id="item3" placeholder="Price" class="w-24 p-2 border rounded">
+      </div>
+
+      <div class="flex space-x-2">
+        <input type="text" placeholder="Item Name" class="flex-1 p-2 border rounded">
+        <input type="number" id="item4" placeholder="Price" class="w-24 p-2 border rounded">
+      </div>
+    </div>
+
+    <button onclick="calculateTotal()" class="mt-4 w-full bg-pink-500 text-white p-2 rounded hover:bg-pink-600">Calculate Total</button>
+
+    <div class="mt-4">
+      <input id="total" type="text" placeholder="₱ 0.00" class="w-full p-2 border rounded font-semibold text-lg text-center">
+    </div>
+
+    <div class="mt-4">
+      <input id="payment" type="number" placeholder="Enter Payment" class="w-full p-2 border rounded text-center">
+    </div>
+
+    <button onclick="calculateChange()" class="mt-4 w-full bg-pink-500 text-white p-2 rounded hover:bg-pink-600">Calculate Change</button>
+
+    <div class="mt-4">
+      <input id="change" type="text" placeholder="₱ 0.00" class="w-full p-2 border rounded font-semibold text-lg text-center">
+    </div>
+
+  </div>
+
+</body>
+</html>
